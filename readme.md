@@ -352,6 +352,11 @@ University of Mons, Belgium, 2 July 2013
 
 ### Awards
 
+**ICSME 2026 Distinguished Paper**
+42nd International Conference on Software Maintenance and Evolution
+Distinguished Paper Award for *GHAgentFiles: A dataset of coding agent file histories in GitHub repositories*
+[Download](files/ICSME26-award.jpg)
+
 **MSR 2025 Distinguished Paper**
 22nd International Conference on Mining Software Repositories
 Distinguished paper award for *A Dataset of Contributor Activities in the NumFocus Open-Source Community*
