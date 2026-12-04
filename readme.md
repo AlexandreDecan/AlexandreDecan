@@ -352,6 +352,11 @@ University of Mons, Belgium, 2 July 2013
 
 ### Awards
 
+**SANER 2027 Most Influential Paper Award**
+34th IEEE International Conference on Software Analysis, Evolution and Reengineering
+SANER 2017 Most Influential Paper Award for *An Empirical Comparison of Dependency Issues in OSS Packaging Ecosystems*
+[Download](files/SANER27-mip.png)
+
 **ICSME 2026 Distinguished Paper**
 42nd International Conference on Software Maintenance and Evolution
 Distinguished Paper Award for *GHAgentFiles: A dataset of coding agent file histories in GitHub repositories*
